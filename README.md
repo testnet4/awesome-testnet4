@@ -2,6 +2,10 @@
 
 A curated, collaborative list of awesome testnet4 resources
 
+## Nodes
+
+- [Bitcoin 2050](https://github.com/bitcoin-2050/node) (`bitcoin2050d -testnet4`)
+
 ## Wallets
 
 - [Testnet4 Web Wallet](https://testnet4.github.io/wallet/)
